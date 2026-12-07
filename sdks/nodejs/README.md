@@ -3,6 +3,8 @@
 Official TypeScript SDK for [VectaPay](https://vectapay.co.ke) — collect mobile money payments,
 send payouts, and read analytics/reconciliation data across M-Pesa, Airtel Money, and Paystack.
 
+Source and issues: <https://github.com/Petergrac/vectapay-sdks>.
+
 ```bash
 npm install @vectapay/sdk
 ```

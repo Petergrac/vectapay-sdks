@@ -7,6 +7,8 @@ Zero external dependencies — built entirely on the .NET base class library
 (`System.Net.Http.HttpClient`, `System.Text.Json`, `System.Security.Cryptography`). Targets
 `net8.0`.
 
+Source and issues: <https://github.com/Petergrac/vectapay-sdks>.
+
 ## Install
 
 There is no NuGet package published yet — reference the project directly from a local checkout,

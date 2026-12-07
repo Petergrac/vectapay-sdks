@@ -3,6 +3,8 @@
 Official Python SDK for [VectaPay](https://vectapay.co.ke) — collect mobile money payments, send
 payouts, and read analytics/reconciliation data across M-Pesa, Airtel Money, and Paystack.
 
+Source and issues: <https://github.com/Petergrac/vectapay-sdks>.
+
 Zero runtime dependencies — everything is built on the Python standard library
 (`urllib.request`, `json`, `hmac`, `hashlib`). Requires Python 3.10+.
 

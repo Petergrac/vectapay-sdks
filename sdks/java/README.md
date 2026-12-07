@@ -8,6 +8,8 @@ Zero external dependencies — built entirely on the JDK (`java.net.http.HttpCli
 needs). Requires Java 17+; developed and verified against Java 21. Published on Maven Central as
 `ke.co.vectapay:vectapay-sdk`.
 
+Source and issues: <https://github.com/Petergrac/vectapay-sdks>.
+
 ## Install
 
 Published on Maven Central:

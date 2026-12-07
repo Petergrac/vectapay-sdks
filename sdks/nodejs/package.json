@@ -1,0 +1,59 @@
+{
+  "name": "@vectapay/sdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for VectaPay — mobile money collections, payouts, and reporting.",
+  "homepage": "https://vectapay.co.ke",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Petergrac/vectapay-sdks.git",
+    "directory": "sdks/nodejs"
+  },
+  "bugs": {
+    "url": "https://github.com/Petergrac/vectapay-sdks/issues"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "docs": "typedoc",
+    "lint": "eslint src examples --fix",
+    "test": "tsc --noEmit -p examples/tsconfig.json",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "vectapay",
+    "payments",
+    "kenya",
+    "mpesa",
+    "airtel-money",
+    "paystack"
+  ],
+  "author": "Peter Wanjiru",
+  "license": "MIT",
+  "dependencies": {
+    "@vectapay/contracts": "workspace:^0.1.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.2.0",
+    "@eslint/js": "^9.18.0",
+    "@types/node": "^22.10.7",
+    "eslint": "^9.18.0",
+    "eslint-config-prettier": "^10.0.1",
+    "eslint-plugin-prettier": "^5.2.2",
+    "globals": "^16.0.0",
+    "prettier": "^3.4.2",
+    "typedoc": "^0.28.20",
+    "typedoc-plugin-markdown": "^4.13.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.20.0"
+  }
+}

@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vectapay"
+version = "0.1.0"
+description = "Python SDK for VectaPay — collect mobile money payments, send payouts, and read analytics/reconciliation data across M-Pesa, Airtel Money, and Paystack."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "VectaPay" }]
+keywords = ["vectapay", "mpesa", "airtel money", "paystack", "kenya", "payments"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Operating System :: OS Independent",
+  "Intended Audience :: Developers",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://vectapay.co.ke"
+Repository = "https://github.com/Petergrac/vectapay-sdks"
+Issues = "https://github.com/Petergrac/vectapay-sdks/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+vectapay = ["py.typed"]

@@ -1,0 +1,9 @@
+{
+  "name": "vectapay-sdks",
+  "private": true,
+  "packageManager": "pnpm@10.28.1",
+  "scripts": {
+    "build": "pnpm --filter @vectapay/contracts --filter @vectapay/sdk run build",
+    "test": "pnpm --filter @vectapay/sdk run test"
+  }
+}

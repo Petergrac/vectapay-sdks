@@ -7,6 +7,8 @@ a bare number),
 typed errors, and a `WebhookHandler` for verifying signed webhook deliveries — ported faithfully
 per language rather than auto-generated, so each one reads like it was written for that language.
 
+Public read-only mirror: <https://github.com/Petergrac/vectapay-sdks>.
+
 | Language | Location | Zero dependencies? |
 | --- | --- | --- |
 | TypeScript | [`sdks/nodejs`](./nodejs) — the primary SDK, named `@vectapay/sdk` | No — one runtime dependency, `@vectapay/contracts` |

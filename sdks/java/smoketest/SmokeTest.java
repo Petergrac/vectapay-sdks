@@ -189,11 +189,12 @@ public final class SmokeTest {
 
     private static void clientConstruction() {
         System.out.println("-- Client construction --");
-        check("VectaPayClient constructs and wires up all seven resources", () -> {
+        check("VectaPayClient constructs and wires up all eight resources", () -> {
             VectaPayClient client = new VectaPayClient(VectaPayClientConfig.builder()
                 .apiKey("pk_test_dummy_key_for_smoke_test")
                 .build());
-            return client.payments != null && client.payouts != null && client.analytics != null
+            return client.payments != null && client.expectedPayments != null
+                && client.payouts != null && client.analytics != null
                 && client.reconciliation != null && client.disputes != null && client.eventLog != null
                 && client.subscriptions != null;
         });

@@ -225,10 +225,11 @@ Check("ParseEvent throws WebhookSignatureException for an invalid signature", ()
 Console.WriteLine();
 Console.WriteLine("-- Client construction --");
 
-Check("VectaPayClient constructs and wires up all seven resources", () =>
+Check("VectaPayClient constructs and wires up all eight resources", () =>
 {
     using var client = new VectaPayClient(new VectaPayClientConfig { ApiKey = "pk_test_smoketest" });
     Assert(client.Payments is not null, "Payments");
+    Assert(client.ExpectedPayments is not null, "ExpectedPayments");
     Assert(client.Payouts is not null, "Payouts");
     Assert(client.Analytics is not null, "Analytics");
     Assert(client.Reconciliation is not null, "Reconciliation");

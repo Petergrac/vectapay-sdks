@@ -18,7 +18,7 @@ Published on Maven Central:
 <dependency>
   <groupId>ke.co.vectapay</groupId>
   <artifactId>vectapay-sdk</artifactId>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
 </dependency>
 ```
 
@@ -26,7 +26,7 @@ For local development from this directory:
 
 ```bash
 cd sdks/java
-mvn install -Dgpg.skip   # installs ke.co.vectapay:vectapay-sdk:0.1.0 into your local ~/.m2 repository
+mvn install -Dgpg.skip   # installs ke.co.vectapay:vectapay-sdk:0.1.1 into your local ~/.m2 repository
 ```
 
 ## Quickstart
@@ -70,10 +70,10 @@ WebhookEvent event = webhooks.parseEvent(rawBody, signatureHeader); // throws if
 
 ## What this SDK covers
 
-`payments`, `payouts`, `analytics`, `reconciliation`, `disputes`, `eventLog`, and `subscriptions` —
-the seven resource namespaces reachable with an API key today. Customers, Payment Links, webhook
-configuration, provider account management, billing, and exports are dashboard-session-only on the
-backend right now and aren't wrapped here — see
+`payments`, `expectedPayments`, `payouts`, `analytics`, `reconciliation`, `disputes`, `eventLog`,
+and `subscriptions` — the eight resource namespaces reachable with an API key today. Customers,
+Payment Links, webhook configuration, provider account management, billing, and exports are
+dashboard-session-only on the backend right now and aren't wrapped here — see
 `apps/backend/src/modules/payments/providers/` for the current per-provider
 capability declarations.
 

@@ -39,6 +39,13 @@ public enum DisputeStatus
     [EnumMember(Value = "RESOLVED")] Resolved,
 }
 
+public enum ExpectedPaymentStatus
+{
+    [EnumMember(Value = "OPEN")] Open,
+    [EnumMember(Value = "SETTLED")] Settled,
+    [EnumMember(Value = "CANCELLED")] Cancelled,
+}
+
 /// <summary>Daraja B2C command — which account the payout is drawn from and how it's reported.</summary>
 public enum B2CCommandId
 {

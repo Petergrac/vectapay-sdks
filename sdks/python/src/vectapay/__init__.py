@@ -33,6 +33,7 @@ from .core import HttpClient, RetryConfig, build_query_string
 from .enums import (
     B2CCommandId,
     DisputeStatus,
+    ExpectedPaymentStatus,
     FailureCode,
     PaymentType,
     PlatformEventType,
@@ -58,6 +59,12 @@ from .pagination import iterate_items_pages, iterate_offset_pages
 from .resources.analytics import AnalyticsQueryParams, AnalyticsResource
 from .resources.disputes import DisputesResource, ListDisputesParams
 from .resources.event_log import EventLogResource, ListEventLogParams
+from .resources.expected_payments import (
+    CreateExpectedPaymentRequest,
+    ExpectedPaymentsResource,
+    ListExpectedPaymentsParams,
+    UpdateExpectedPaymentRequest,
+)
 from .resources.payments import (
     CollectPaymentRequest,
     CollectPaymentResult,
@@ -87,6 +94,7 @@ __all__ = [
     "build_query_string",
     "B2CCommandId",
     "DisputeStatus",
+    "ExpectedPaymentStatus",
     "FailureCode",
     "PaymentType",
     "PlatformEventType",
@@ -115,6 +123,10 @@ __all__ = [
     "ListDisputesParams",
     "EventLogResource",
     "ListEventLogParams",
+    "CreateExpectedPaymentRequest",
+    "ExpectedPaymentsResource",
+    "ListExpectedPaymentsParams",
+    "UpdateExpectedPaymentRequest",
     "CollectPaymentRequest",
     "CollectPaymentResult",
     "ListPaymentsParams",

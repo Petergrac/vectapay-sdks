@@ -28,7 +28,7 @@ README for how to build and reference it from a local checkout.
 ## What's covered
 
 All four wrap the same seven core resources — payments, payouts, analytics, reconciliation,
-disputes, eventLog, and subscriptions. The TypeScript SDK also exposes `expectedPayments`.
+disputes, eventLog, and subscriptions. All four also expose `expectedPayments`.
 Customers, Payment Links, webhook configuration, provider account management, billing, and exports
 are dashboard-session-only on the backend right now. See
 `apps/backend/src/modules/payments/providers/` for the current per-provider

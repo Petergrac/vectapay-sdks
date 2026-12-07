@@ -67,9 +67,9 @@ original bytes when nothing about key order or number formatting changed in the 
 
 ## What's included
 
-- `client.py` — `VectaPayClient`, the SDK entry point. One client per API key, composing seven
-  resource namespaces: `payments`, `payouts`, `analytics`, `reconciliation`, `disputes`,
-  `event_log`, `subscriptions`.
+- `client.py` — `VectaPayClient`, the SDK entry point. One client per API key, composing eight
+  resource namespaces: `payments`, `expected_payments`, `payouts`, `analytics`, `reconciliation`,
+  `disputes`, `event_log`, `subscriptions`.
 - `core.py` — the HTTP transport: auth header, timeout, and retry policy (retries network
   errors, HTTP 429, and 5xx with exponential backoff; honors `Retry-After` on 429).
 - `errors.py` — `VectaPayError` and its subclasses, dispatched by HTTP status code
@@ -86,11 +86,11 @@ original bytes when nothing about key order or number formatting changed in the 
 - `enums.py` — `PublicPaymentStatus`, `ProviderEnvironment`, `FailureCode`, `PlatformEventType`
   (real enums, matching the TypeScript SDK's runtime `enum` declarations) plus a handful of
   `Literal` type aliases for values that are string-literal unions on the TypeScript side too.
-- `resources/` — one module per resource (`payments`, `payouts`, `analytics`, `reconciliation`,
-  `disputes`, `event_log`, `subscriptions`), each method mapped 1:1 to the corresponding TypeScript
-  SDK method.
+- `resources/` — one module per resource (`payments`, `expected_payments`, `payouts`, `analytics`,
+  `reconciliation`, `disputes`, `event_log`, `subscriptions`), each method mapped 1:1 to the
+  corresponding TypeScript SDK method.
 
-Only these seven resources are exposed because they're the only surface reachable with an API key
+Only these eight resources are exposed because they're the only surface reachable with an API key
 on the real backend — customers, payment links, webhook config, provider accounts, billing, and
 exports are dashboard-session-only and out of scope here, matching the TypeScript SDK.
 

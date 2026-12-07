@@ -33,11 +33,12 @@ def check(label: str, condition: bool) -> None:
 
 client = VectaPayClient(api_key="pk_test_smoke")
 check(
-    "client exposes all seven resource namespaces",
+    "client exposes all eight resource namespaces",
     all(
         hasattr(client, name)
         for name in (
             "payments",
+            "expected_payments",
             "payouts",
             "analytics",
             "reconciliation",

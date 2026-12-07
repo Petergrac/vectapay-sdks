@@ -54,10 +54,10 @@ var evt = webhooks.ParseEvent(rawBody, request.Headers["X-Signature"]); // throw
 
 ## What this SDK covers
 
-`Payments`, `Payouts`, `Analytics`, `Reconciliation`, `Disputes`, `EventLog`, and `Subscriptions` —
-the seven resource namespaces reachable with an API key today. Customers, Payment Links, webhook
-configuration, provider account management, billing, and exports are dashboard-session-only on the
-backend right now and aren't wrapped here — see
+`Payments`, `ExpectedPayments`, `Payouts`, `Analytics`, `Reconciliation`, `Disputes`, `EventLog`,
+and `Subscriptions` — the eight resource namespaces reachable with an API key today. Customers,
+Payment Links, webhook configuration, provider account management, billing, and exports are
+dashboard-session-only on the backend right now and aren't wrapped here — see
 `apps/backend/src/modules/payments/providers/` for the current per-provider
 capability declarations.
 

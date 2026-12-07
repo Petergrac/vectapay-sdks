@@ -142,7 +142,14 @@ export class HttpClient {
       });
 
       clearTimeout(timeoutId);
-      const data = (await response.json()) as unknown;
+      const text = await response.text();
+      let data: unknown;
+      try {
+        data = text ? JSON.parse(text) : undefined;
+      } catch {
+        // A non-JSON error body is still useful for the error message.
+        data = text;
+      }
       this.log("debug", `← ${response.status} ${url}`, data);
 
       if (!response.ok) {

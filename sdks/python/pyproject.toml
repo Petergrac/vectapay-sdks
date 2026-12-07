@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "vectapay"
-version = "0.1.0"
+version = "0.1.1"
 description = "Python SDK for VectaPay — collect mobile money payments, send payouts, and read analytics/reconciliation data across M-Pesa, Airtel Money, and Paystack."
 readme = "README.md"
 requires-python = ">=3.10"

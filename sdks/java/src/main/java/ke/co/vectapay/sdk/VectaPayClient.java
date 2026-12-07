@@ -3,6 +3,7 @@ package ke.co.vectapay.sdk;
 import ke.co.vectapay.sdk.resources.AnalyticsResource;
 import ke.co.vectapay.sdk.resources.DisputesResource;
 import ke.co.vectapay.sdk.resources.EventLogResource;
+import ke.co.vectapay.sdk.resources.ExpectedPaymentsResource;
 import ke.co.vectapay.sdk.resources.PaymentsResource;
 import ke.co.vectapay.sdk.resources.PayoutsResource;
 import ke.co.vectapay.sdk.resources.ReconciliationResource;
@@ -16,6 +17,9 @@ public final class VectaPayClient {
 
     /** Collect, list, refund, and check the status of payments. */
     public final PaymentsResource payments;
+
+    /** Pre-declare orders and invoices so incoming Paybill/Till payments match automatically. */
+    public final ExpectedPaymentsResource expectedPayments;
 
     /** Send single or bulk payouts and track scheduled batches. */
     public final PayoutsResource payouts;
@@ -38,6 +42,7 @@ public final class VectaPayClient {
     public VectaPayClient(VectaPayClientConfig config) {
         this.http = new HttpTransport(config);
         this.payments = new PaymentsResource(http);
+        this.expectedPayments = new ExpectedPaymentsResource(http);
         this.payouts = new PayoutsResource(http);
         this.analytics = new AnalyticsResource(http);
         this.reconciliation = new ReconciliationResource(http);

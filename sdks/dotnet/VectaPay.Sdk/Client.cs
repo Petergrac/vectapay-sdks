@@ -10,6 +10,9 @@ public sealed class VectaPayClient : IDisposable
     /// <summary>Collect, list, refund, and check the status of payments.</summary>
     public PaymentsResource Payments { get; }
 
+    /// <summary>Pre-declare orders and invoices so incoming Paybill/Till payments match automatically.</summary>
+    public ExpectedPaymentsResource ExpectedPayments { get; }
+
     /// <summary>Send single or bulk payouts and track scheduled batches.</summary>
     public PayoutsResource Payouts { get; }
 
@@ -32,6 +35,7 @@ public sealed class VectaPayClient : IDisposable
     {
         _http = new VectaPayHttpTransport(config);
         Payments = new PaymentsResource(_http);
+        ExpectedPayments = new ExpectedPaymentsResource(_http);
         Payouts = new PayoutsResource(_http);
         Analytics = new AnalyticsResource(_http);
         Reconciliation = new ReconciliationResource(_http);

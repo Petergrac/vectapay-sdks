@@ -96,3 +96,4 @@ ScheduledPayoutBatchStatus = Literal["APPROVAL_PENDING", "SCHEDULED", "BLOCKED",
 DisputeStatus = Literal["OPEN", "RESOLVED"]
 PaymentType = Literal["STK_PUSH", "C2B_PAYBILL", "C2B_TILL", "B2C"]
 ReconciliationStatus = Literal["MATCHED", "UNMATCHED", "DISPUTED", "REFUNDED"]
+ExpectedPaymentStatus = Literal["OPEN", "SETTLED", "CANCELLED"]

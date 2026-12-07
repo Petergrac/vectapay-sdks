@@ -6,6 +6,7 @@ from .core import DEFAULT_BASE_URL, DEFAULT_TIMEOUT_MS, HttpClient, RetryConfig
 from .resources.analytics import AnalyticsResource
 from .resources.disputes import DisputesResource
 from .resources.event_log import EventLogResource
+from .resources.expected_payments import ExpectedPaymentsResource
 from .resources.payments import PaymentsResource
 from .resources.payouts import PayoutsResource
 from .resources.reconciliation import ReconciliationResource
@@ -36,6 +37,8 @@ class VectaPayClient:
 
         # Collect, list, refund, and check the status of payments.
         self.payments = PaymentsResource(http)
+        # Pre-declare orders and invoices so incoming Paybill/Till payments match automatically.
+        self.expected_payments = ExpectedPaymentsResource(http)
         # Send single or bulk payouts and track scheduled batches.
         self.payouts = PayoutsResource(http)
         # Revenue, volume, and status-distribution reporting.

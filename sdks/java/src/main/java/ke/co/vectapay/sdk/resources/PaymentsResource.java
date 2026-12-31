@@ -71,7 +71,7 @@ public final class PaymentsResource {
         return new PaymentStatusSnapshot((JsonObject) result);
     }
 
-    /** Live Daraja status by {@code checkoutRequestId} — STK push only, cached ~30s server-side. */
+    /** Live status query by provider payment reference (STK checkout id, Paystack reference, Airtel transaction id). */
     public PaymentStatusQueryResponseDto statusByCheckoutRequestId(String checkoutRequestId) {
         JsonValue result = http.requestWithRetry(
             "GET", "/payments/status-query/" + urlEncode(checkoutRequestId), null);
@@ -488,7 +488,7 @@ public final class PaymentsResource {
             return getString("queriedAt");
         }
 
-        /** {@code "CACHE"} or {@code "DARAJA"}. */
+        /** {@code "DATABASE"} or {@code "LIVE"}. */
         public String source() {
             return getString("source");
         }

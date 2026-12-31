@@ -112,7 +112,7 @@ class PaymentsResource:
         return self._http.request_with_retry("GET", f"/payments/{payment_id}/status")
 
     def status_by_checkout_request_id(self, checkout_request_id: str) -> Dict[str, Any]:
-        """Live Daraja status by `checkoutRequestId` — STK push only, cached ~30s server-side."""
+        """Live status query by provider payment reference (STK checkout id, Paystack reference, Airtel transaction id)."""
         return self._http.request_with_retry(
             "GET", f"/payments/status-query/{quote(checkout_request_id, safe='')}"
         )

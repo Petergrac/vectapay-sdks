@@ -312,7 +312,7 @@ export interface PaymentStatusQueryResponseDto {
   createdAt: string;
   updatedAt: string;
   queriedAt: string;
-  source: "DATABASE" | "DARAJA";
+  source: "DATABASE" | "LIVE";
 }
 
 export type ReportType =

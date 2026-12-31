@@ -113,7 +113,7 @@ export class PaymentsResource {
     return this.http.requestWithRetry("GET", `/payments/${paymentId}/status`);
   }
 
-  /** Live Daraja status by `checkoutRequestId` — STK push only, cached ~30s server-side. */
+  /** Live status query by provider payment reference (STK checkout id, Paystack reference, Airtel transaction id). */
   statusByCheckoutRequestId(
     checkoutRequestId: string,
   ): Promise<PaymentStatusQueryResponseDto> {

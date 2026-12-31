@@ -125,7 +125,7 @@ public sealed class PaymentsResource
     public Task<PaymentStatusSnapshot> StatusAsync(string paymentId, CancellationToken cancellationToken = default) =>
         _http.RequestWithRetryAsync<PaymentStatusSnapshot>(HttpMethod.Get, $"/payments/{paymentId}/status", null, cancellationToken);
 
-    /// <summary>Live Daraja status by <paramref name="checkoutRequestId"/> — STK push only, cached ~30s server-side.</summary>
+    /// <summary>Live status query by provider payment reference (STK checkout id, Paystack reference, Airtel transaction id).</summary>
     public Task<PaymentStatusQueryResponseDto> StatusByCheckoutRequestIdAsync(string checkoutRequestId, CancellationToken cancellationToken = default) =>
         _http.RequestWithRetryAsync<PaymentStatusQueryResponseDto>(
             HttpMethod.Get,

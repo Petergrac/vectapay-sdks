@@ -101,6 +101,13 @@ public enum BalanceSource
     [EnumMember(Value = "DARAJA")] Daraja,
 }
 
+/// <summary>Where a status-query response's data came from.</summary>
+public enum StatusQuerySource
+{
+    [EnumMember(Value = "DATABASE")] Database,
+    [EnumMember(Value = "LIVE")] Live,
+}
+
 public enum WebhookDeliveryStatus
 {
     [EnumMember(Value = "pending")] Pending,

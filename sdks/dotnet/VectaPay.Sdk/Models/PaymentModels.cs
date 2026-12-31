@@ -48,7 +48,7 @@ public sealed record PaymentStatusQueryResponseDto
     public required string CreatedAt { get; init; }
     public required string UpdatedAt { get; init; }
     public required string QueriedAt { get; init; }
-    public required BalanceSource Source { get; init; }
+    public required StatusQuerySource Source { get; init; }
 }
 
 public sealed record PaymentSummaryDto

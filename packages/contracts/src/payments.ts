@@ -695,8 +695,6 @@ export interface PaymentDetailsResponse {
   customerMetrics?: PaymentCustomerMetricsDto;
   relatedPayments?: PaymentRelationItemDto[];
   relatedPaymentsSummary?: PaymentRelationsSummaryDto;
-  /** Other recent payments from the same hashed M-Pesa payer (C2B fingerprint). */
-  samePayerPayments?: RelatedPaymentDto[];
   customerHistory: CustomerHistoryItemDto[];
   /** Backend-driven allowed-actions contract — see `docs/plan/09-phase-6-design-system.md` §6.2. */
   actions: ResourceAction[];
